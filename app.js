@@ -206,11 +206,11 @@ function appShell(content) {
   const dark = getTheme() === "dark";
   return `<div class="app-shell" data-theme="${dark ? "dark" : "light"}">
     <header class="site-header"><div class="header-inner">
-      <a class="brand" href="#/"><span class="brand-mark">٢ث</span><span class="brand-copy"><span class="brand-name">${APP_NAME}</span><span class="brand-sub">مذاكرة أزهرية على مهل</span></span></a>
+      <a class="brand" href="#/"><span class="brand-mark">٢ث</span><span class="brand-copy"><span class="brand-name">${APP_NAME}</span><span class="brand-sub">يوسف سليم</span></span></a>
       <div class="header-actions"><a class="ghost-btn" href="#/history">${icons.history} سجل المحاولات</a><button class="icon-btn" id="themeToggle" title="تبديل المظهر">${dark ? icons.sun : icons.moon}</button></div>
     </div></header>
     <main>${content}</main>
-    <footer class="site-footer"><span>${APP_NAME}</span><span>محتوى تدريبي للمراجعة — بلا مؤقت</span></footer>
+    <footer class="site-footer"><span>${APP_NAME}</span><span>يوسف سليم</span></footer>
     <div class="toast" id="toast"></div>
   </div>`;
 }
